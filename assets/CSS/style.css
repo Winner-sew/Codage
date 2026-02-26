@@ -1,0 +1,397 @@
+
+/* ===== TITLE ===== */
+h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+/* ===== INPUT ===== */
+input[type="text"] {
+    width: 100%;
+    padding: 14px;
+    border-radius: 12px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    margin-bottom: 15px;
+    background: rgba(255,255,255,0.1);
+    color: white;
+}
+
+/* ===== BUTTONS ===== */
+button {
+    padding: 14px 24px;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    background: linear-gradient(135deg, #4ecdc4, #38bdf8);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+button[name="muter"] {
+    background: #ff6b6b;
+}
+
+button[name="synthese"] {
+    background: #4ecdc4;
+}
+
+button[name="transcription"] {
+    background: #ffe66d;
+    color: black;
+}
+
+button[name="reset"] {
+    background: #95a5a6;
+}
+/* ===== MESSAGE ===== */
+.message {
+    color: #2ecc71;
+    font-weight: bold;
+}
+
+.error {
+    color: #ff6b6b;
+    font-weight: bold;
+}
+
+/* ===== SEQUENCE BOX ===== */
+.sequence-box {
+    margin-top: 20px;
+    padding: 15px;
+    background: rgba(0,0,0,0.3);
+    border-radius: 12px;
+    text-align: center;
+    font-size: 22px;
+    letter-spacing: 5px;
+}
+
+/* ===== ADN COLORS ===== */
+.base {
+    padding: 5px 8px;
+    border-radius: 6px;
+    margin: 2px;
+    display: inline-block;
+}
+
+.A { background: #e74c3c; }
+.T { background: #3498db; }
+.G { background: #2ecc71; }
+.C { background: #f1c40f; color: black; }
+.U { background: #9b59b6; }
+
+/* ===== HISTORY ===== */
+ul {
+    margin-top: 20px;
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: rgba(255,255,255,0.08);
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+}
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 20px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+/* Reset simple */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #0f172a;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #1e293b;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: #38bdf8;
+}
+
+/* NAVBAR BUTTON STYLE */
+.nav-links a {
+    padding: 10px 18px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #4ecdc4, #38bdf8);
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+}
+
+.logout {
+    background: linear-gradient(135deg, #ff6b6b, #ef4444) !important;
+}
+
+/* Container principal */
+.container {
+    flex: 1;
+    padding: 40px;
+}
+
+/* Dashboard */
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: #38bdf8;
+}
+
+/* Footer */
+footer {
+    background: #1e293b;
+    text-align: center;
+    padding: 15px;
+}
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+}
+
+.auth-box {
+    background: #1e293b;
+    padding: 40px;
+    border-radius: 12px;
+    width: 350px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+    text-align: center;
+}
+
+.auth-box input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: none;
+}
+
+.auth-box button {
+    width: 100%;
+    padding: 10px;
+    background: #38bdf8;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.auth-box button:hover {
+    background: #0ea5e9;
+}
+
+.error {
+    color: #ef4444;
+    margin-top: 10px;
+}
+.progress {
+    width: 100%;
+    background: rgba(255,255,255,0.1);
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+.progress-bar {
+    width: 0%;
+    height: 30px;
+    background: #4ecdc4;
+    text-align: center;
+    line-height: 30px;
+    transition: width 0.3s;
+}
+/* LOGO */
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 40px;
+}
+
+.logo-container img {
+    height: 40px;
+    width: auto;
+}
+
+.logo-container h1 {
+    font-size: 20px;
+    color: #38bdf8;
+}
+.library {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.gene-card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    transition: 0.3s;
+}
+
+.gene-card:hover {
+    transform: translateY(-5px);
+}
+
+.gene-card h3 {
+    margin-bottom: 10px;
+    color: #38bdf8;
+}
+
+.sequence {
+    font-family: monospace;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+.report {
+    margin-top: 25px;
+    padding: 20px;
+    border-radius: 12px;
+    transition: 0.4s ease;
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+.report.succès {
+    background: linear-gradient(135deg, #064e3b, #10b981);
+    color: white;
+}
+
+.report.échec {
+    background: linear-gradient(135deg, #7f1d1d, #ef4444);
+    color: white;
+}
+
+.report-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.report-item {
+    background: rgba(255,255,255,0.1);
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.report-item span {
+    display: block;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+.report-item strong {
+    font-size: 1.2rem;
+}
+
+.result strong {
+    font-size: 1.4rem;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+/* ===== INSERTION GENES ===== */
+
+hr {
+    margin: 25px 0;
+    opacity: 0.3;
+}
+
+button[name^="insert"] {
+    background: linear-gradient(135deg,#a855f7,#6366f1);
+}
+
+button[name^="insert"]:hover {
+    transform: scale(1.05);
+}
+
+.auth-box .success {
+    background: #22c55e;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.auth-box .success a {
+    color: white;
+    font-weight: bold;
+    text-decoration: underline;
+}
